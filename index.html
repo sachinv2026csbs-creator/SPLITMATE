@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SplitMate - Bill Splitter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="box">
+    <h1>SplitMate</h1>
+    <p>Quick Bill & Tip Splitter</p>
+
+    <input type="number" id="bill" placeholder="Total Bill (₹)">
+    <input type="number" id="tip" placeholder="Tip % (e.g. 10)">
+    <input type="number" id="people" placeholder="Number of People">
+
+    <button onclick="splitBill()">Calculate Split</button>
+
+    <div class="result" id="output">Each person pays: ₹0.00</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
